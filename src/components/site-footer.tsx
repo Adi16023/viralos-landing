@@ -32,6 +32,9 @@ export function SiteFooter() {
           <p className="mt-4 max-w-sm text-[#3a3a3a]">
             {copy.footerDescription}
           </p>
+          <p className="mt-3 max-w-sm text-sm text-[#3a3a3a]">
+            {copy.operatorLine}
+          </p>
           <a className="mt-5 inline-block font-medium text-[#1585AC]" href={`mailto:${SITE.contactEmail}`}>
             {SITE.contactEmail}
           </a>

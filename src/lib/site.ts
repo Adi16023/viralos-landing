@@ -2,8 +2,15 @@ export const SITE = {
   name: "Viralos",
   description:
     "Viralos is an Instagram DM automation platform for professional accounts. It replies through the official Instagram API, only after a person messages you, comments, or replies to a story.",
+  /** GST legal name — must match Meta Business Verification exactly. */
+  legalName: "TECHAUS",
+  legalForm: "Partnership",
+  legalCity: "Chennai",
+  legalAddress:
+    "No 3, Avvai Street, Meenakshi Amman Nagar, Alwar Thirunagar, Chennai, Tamil Nadu 600087",
+  operatorLine: "Viralos is operated by TECHAUS (Partnership), Chennai.",
   contactEmail: "techaus2026@gmail.com",
-  updated: "October 14, 2026",
+  updated: "December 1, 2026",
 } as const;
 
 export function siteOrigin(request: Request) {

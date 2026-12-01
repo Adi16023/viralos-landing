@@ -14,9 +14,9 @@ export default function TermsPage() {
     <LegalShell kicker="Viralos" title="Terms of Service">
       <p>
         These terms are the agreement between you and {SITE.name} for the Viralos website and the
-        Instagram DM automation service. If you connect an Instagram account or send messages
-        through Viralos, you agree to these terms, the <a href="/privacy">Privacy Policy</a>, and
-        the <a href="/cookies">Cookie Policy</a>.
+        Instagram DM automation service. {SITE.operatorLine} If you connect an Instagram account or
+        send messages through Viralos, you agree to these terms, the{" "}
+        <a href="/privacy">Privacy Policy</a>, and the <a href="/cookies">Cookie Policy</a>.
       </p>
       <p>
         If you use Viralos for a company, you confirm that you can bind that company. The service

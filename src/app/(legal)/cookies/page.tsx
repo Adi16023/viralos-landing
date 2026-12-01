@@ -58,7 +58,7 @@ export default function CookiesPage() {
         </tbody>
       </table>
       <p>
-        The host, Vercel, may process IP addresses and request logs to deliver the site and resist
+        The host, Cloudflare, may process IP addresses and request logs to deliver the site and resist
         abuse. Those logs are described in the Privacy Policy. They are not an advertising cookie.
       </p>
 

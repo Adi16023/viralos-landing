@@ -28,8 +28,10 @@ export default function PrivacyPage() {
       <h2>1. Who we are</h2>
       <p>
         Viralos is an Instagram DM automation platform. It sends and organizes replies for Instagram
-        professional accounts through Meta’s official Instagram API. The privacy contact for this
-        policy is <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+        professional accounts through Meta’s official Instagram API. {SITE.operatorLine} The legal
+        entity behind Viralos is {SITE.legalName}, a {SITE.legalForm}, with its principal place of
+        business at {SITE.legalAddress}. The privacy contact for this policy is{" "}
+        <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
       </p>
       <p>
         For messages inside a connected Instagram account, the business customer decides why those
@@ -145,7 +147,7 @@ export default function PrivacyPage() {
       <h2>6. Who else processes it</h2>
       <ul>
         <li>Meta Platforms processes the API calls, because that is how Instagram messaging works. Their terms apply to the connected account.</li>
-        <li>Vercel hosts this website and may process IP addresses and request logs on its network.</li>
+        <li>Cloudflare hosts this website and may process IP addresses and request logs on its network.</li>
         <li>When the product database is connected, the host of that database will be listed here before customer message data is stored there. This marketing site does not store Instagram message bodies.</li>
       </ul>
       <p>
@@ -190,7 +192,7 @@ export default function PrivacyPage() {
 
       <h2>10. International transfers</h2>
       <p>
-        This website is hosted on Vercel, which can process a request outside your country. Where
+        This website is hosted on Cloudflare, which can process a request outside your country. Where
         required, we rely on the provider’s standard contractual clauses or the EU-U.S. Data Privacy
         Framework participation of that provider.
       </p>
