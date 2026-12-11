@@ -23,5 +23,11 @@
   ],
   "vars": {
     "NEXT_PUBLIC_SITE_URL": "https://viralos.in"
+  },
+  // Keep request logs and crash details (e.g. Error 1101) in the dashboard
+  // under Workers & Pages → viralos-landing → Logs.
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
   }
 }
