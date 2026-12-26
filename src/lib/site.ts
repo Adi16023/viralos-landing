@@ -10,7 +10,11 @@ export const SITE = {
     "No 3, Avvai Street, Meenakshi Amman Nagar, Alwar Thirunagar, Chennai, Tamil Nadu 600087",
   operatorLine: "Viralos is operated by TECHAUS (Partnership), Chennai.",
   contactEmail: "techaus2026@gmail.com",
+  /** Public business phone, e.g. "+91 98765 43210". Hidden while empty. */
+  contactPhone: "" as string,
   updated: "December 1, 2026",
+  /** Date of the Terms and the Refund and Cancellation Policy. */
+  commerceUpdated: "December 26, 2026",
 } as const;
 
 export function siteOrigin(request: Request) {

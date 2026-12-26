@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalShell kicker="Viralos" title="Terms of Service">
+    <LegalShell kicker="Viralos" title="Terms of Service" updated={SITE.commerceUpdated}>
       <p>
         These terms are the agreement between you and {SITE.name} for the Viralos website and the
         Instagram DM automation service. {SITE.operatorLine} If you connect an Instagram account or
@@ -92,9 +92,15 @@ export default function TermsPage() {
 
       <h2>6. Access and fees</h2>
       <p>
-        Early access is requested by email from the website. We are not charging a subscription on
-        this site. If a paid plan is introduced, the price, the renewal, and how to cancel will be
-        shown before you are billed. Taxes, if any, will be stated at that time.
+        Access is requested from the website. The Spark plan is free. Paid plans are subscriptions,
+        billed monthly or yearly in Indian rupees at the price on the{" "}
+        <a href="/pricing">pricing page</a>. They renew until you cancel. The price, any taxes, and
+        the renewal date are shown before you pay.
+      </p>
+      <p>
+        Payments are handled by a third-party payment gateway. We do not store your full card
+        number. Cancellations and refunds follow the{" "}
+        <a href="/refunds">Refund and Cancellation Policy</a>.
       </p>
 
       <h2>7. Ending access</h2>
@@ -139,7 +145,7 @@ export default function TermsPage() {
 
       <h2>12. Contact</h2>
       <p>
-        <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. Updated {SITE.updated}.
+        <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. Updated {SITE.commerceUpdated}.
       </p>
     </LegalShell>
   );

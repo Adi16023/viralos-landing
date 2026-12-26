@@ -7,10 +7,13 @@ export function LegalShell({
   kicker,
   title,
   children,
+  updated = SITE.updated,
 }: {
   kicker: string;
   title: string;
   children: ReactNode;
+  /** Effective date. Defaults to the site-wide policy date. */
+  updated?: string;
 }) {
   return (
     <>
@@ -20,7 +23,7 @@ export function LegalShell({
         <h1 className="mt-4 font-sans text-5xl tracking-[-0.04em] text-[#000000]">
           {title}
         </h1>
-        <p className="mt-4 text-sm text-[#3a3a3a]">Effective {SITE.updated}. Public page. No login.</p>
+        <p className="mt-4 text-sm text-[#3a3a3a]">Effective {updated}. Public page. No login.</p>
         <article className="legal">{children}</article>
       </main>
       <SiteFooter />

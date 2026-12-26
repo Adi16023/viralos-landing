@@ -18,6 +18,8 @@ const policies = [
   { href: "/terms", label: "Terms of Service" },
   { href: "/cookies", label: "Cookie Policy" },
   { href: "/data-deletion", label: "Data Deletion" },
+  { href: "/refunds", label: "Refunds and Cancellation" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function SiteFooter() {
